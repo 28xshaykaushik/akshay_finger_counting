@@ -1,0 +1,6 @@
+{
+  "name": "PhalanxVision",
+  "description": "Real-time computer vision studio for multi-hand 21-point 3D landmark tracking, geometric vector finger counting, and kinematic telemetry.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
